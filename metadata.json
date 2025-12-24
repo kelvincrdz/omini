@@ -1,0 +1,5 @@
+{
+  "name": "Omni Reader",
+  "description": "A local-first, offline-capable Ebook and Fanfic reader with structure-aware AI translation pipeline.",
+  "requestFramePermissions": []
+}
